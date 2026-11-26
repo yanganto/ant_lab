@@ -4,7 +4,10 @@ render = true
 template = "about.html"
 +++
 
-{{ img(path="/static/img/climb_waterfall.jpg", class="bordered", alt="It's me!", caption="It's me!") }}
+<figure>
+  <img src="/img/climb_waterfall.jpg" alt="It's me!" caption="It's me!" />
+  <figcaption>It's me!</figcaption>
+</figure>
 
 &nbsp;
 
